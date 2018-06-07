@@ -1,4 +1,4 @@
-[[Wiki]]
+[Wiki](Home)
 * [[Bluetooth_Lib]]
 * [[Common_Lib]]
 * [[Joystick_Lib]]
